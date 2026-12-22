@@ -4,6 +4,9 @@ A real-time Indian currency recognition and counting system built using **YOLOv1
 
 The application detects Indian currency notes through a webcam, tracks detected notes, calculates their total value, and supports voice commands for hands-free interaction.
 
+<img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/c26e0894-8820-47be-bd48-f1aa80de334c" />
+
+
 ## Features
 
 - **Currency Detection:** Recognizes six Indian currency denominations: ₹10, ₹20, ₹50, ₹100, ₹200, and ₹500.
