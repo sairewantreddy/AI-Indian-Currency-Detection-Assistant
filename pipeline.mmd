@@ -1,0 +1,14 @@
+graph TD
+    A[User Speech] --> B[Microphone sd.rec]
+    B --> C{Silero VAD Speech?}
+    C -- No Speech --> B
+    C -- Speech Detected --> D[Save temporary WAV]
+    D --> E[Faster Whisper STT]
+    E --> F[Command Parser main.py]
+    F -- "Count / Start" --> G[Launch Camera Thread]
+    F -- "Total / Amount" --> H[Speak Total pyttsx3]
+    F -- "Exit / Close" --> I[Stop Application]
+    G --> J[Webcam Capture cv2]
+    J --> K[YOLOv11 Object Detection]
+    K --> L[ByteTrack tracking_id verification]
+    L -- Tracked for >=10 frames --> M[Add to Total Sum]
